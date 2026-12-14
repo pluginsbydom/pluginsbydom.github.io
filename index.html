@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plugins by Dom: free, open-source audio plugins</title>
+  <meta name="description" content="Free, open-source VST3 plugins and standalone apps for Windows and macOS: stem separation, chord and tempo analysis, a guitar rack, a curve-driven glitch effect and a sample browser.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">Plugins by Dom</a>
+    <nav>
+      <a href="#stemforge">StemForge</a>
+      <a href="#tracklens">TrackLens</a>
+      <a href="#toneshelf">ToneShelf</a>
+      <a href="#zoetrope">Zoetrope</a>
+      <a href="#cratedig">Cratedig</a>
+      <a href="https://github.com/pluginsbydom">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Free audio plugins,<br>with the source code.</h1>
+      <p>VST3 plugins and standalone apps for Windows and macOS. Download an installer, run it, then rescan plugins in your DAW. Everything runs on your own computer.</p>
+    </section>
+
+    <!-- Each product: one <article>. Media is an <img> or a <video autoplay muted loop playsinline>. -->
+
+    <article class="product" id="stemforge" style="--accent:#e9a15a">
+      <div class="media">
+        <img src="media/stemforge.png" width="902" height="640" alt="StemForge window: a drop zone that says Drop a song to split it into stems" loading="lazy">
+      </div>
+      <div class="info">
+        <p class="kind">Stem separator</p>
+        <h2>StemForge</h2>
+        <p>Drop in a song and get it back as six synchronized stems: vocals, drums, bass, guitar, piano and other. Preview each one with gain, mute and solo, then export aligned WAV files and drag them into your project.</p>
+        <ul>
+          <li>Runs the Demucs AI model locally, on your GPU when there is one. Your audio never leaves your computer.</li>
+          <li>Separation happens in its own process, so the DAW never stalls.</li>
+          <li>Reuses earlier results for a song it has already split.</li>
+        </ul>
+        <div class="downloads">
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/stemforge/releases/latest/download/StemForge-Setup.exe">Windows<small>10 or 11, 64-bit</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/stemforge/releases/latest/download/StemForge-macOS.pkg">macOS<small>14+, Apple Silicon</small></a>
+          <a class="src" href="https://github.com/pluginsbydom/stemforge">Source</a>
+        </div>
+        <p class="note">The first separation downloads the model, so it needs an internet connection once.</p>
+      </div>
+    </article>
+
+    <article class="product" id="tracklens" style="--accent:#8fb25a">
+      <div class="media">
+        <img src="media/tracklens.png" width="962" height="720" alt="TrackLens window: a circle of fifths with D major highlighted, 123 BPM, main chords Em C D, and a chord timeline" loading="lazy">
+      </div>
+      <div class="info">
+        <p class="kind">Tempo, key and chord analyzer</p>
+        <h2>TrackLens</h2>
+        <p>Drop in a song or a loop to see its tempo, its key and the chords it plays over time. Click the timeline to listen from any point, and export the chords as MIDI.</p>
+        <ul>
+          <li>Finds the main chord progression, often the chorus, as a short summary such as Am F C G.</li>
+          <li>Switch between detected, half-time and double-time BPM.</li>
+          <li>Says when it is unsure instead of guessing.</li>
+        </ul>
+        <div class="downloads">
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/tracklens/releases/latest/download/TrackLens-Setup.exe">Windows<small>10 or 11, 64-bit</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/tracklens/releases/latest/download/TrackLens-macOS.pkg">macOS<small>14+, Apple Silicon</small></a>
+          <a class="src" href="https://github.com/pluginsbydom/tracklens">Source</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" id="toneshelf" style="--accent:#d9b05c">
+      <div class="media">
+        <img src="media/toneshelf.png" width="1002" height="688" alt="ToneShelf window: a rack with noise gate, overdrive, amplifier, cabinet and reverb, and the effect list on the left" loading="lazy">
+      </div>
+      <div class="info">
+        <p class="kind">Guitar amp and effects rack</p>
+        <h2>ToneShelf</h2>
+        <p>Pick effects from the list and they stack up in the rack in the order the sound goes through them. Move, switch off or remove any of them, and save the rack as a preset.</p>
+        <ul>
+          <li>18 effects: gate, compressor, three drives, an amp with clean, crunch and lead channels, cabinet, EQ, wah, pitch shifter, modulation, delay and reverb.</li>
+          <li>Up to 12 effects in the rack. Rates and delay times can follow the song's tempo.</li>
+          <li>10 built-in presets, and automation that stays with an effect when you move it.</li>
+        </ul>
+        <div class="downloads">
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/toneshelf/releases/latest/download/ToneShelf-Setup.exe">Windows<small>10 or 11, 64-bit</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/toneshelf/releases/latest/download/ToneShelf-macOS.pkg">macOS<small>11+, Apple Silicon or Intel</small></a>
+          <a class="src" href="https://github.com/pluginsbydom/toneshelf">Source</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" id="zoetrope" style="--accent:#6cc4a6">
+      <div class="media">
+        <img src="media/zoetrope.png" width="1120" height="720" alt="Zoetrope window: eight effect lanes on the left, a filter curve drawn over a waveform, and a reel of twelve scenes at the bottom" loading="lazy">
+      </div>
+      <div class="info">
+        <p class="kind">Curve-driven glitch effect</p>
+        <h2>Zoetrope</h2>
+        <p>Eight effects each follow a curve you draw, looping in time with the song: stutter, time, filter, drive, crush, volume, pan and space. Twelve scenes hold a full setup, and you switch them from the plugin, from automation, or by playing a key.</p>
+        <ul>
+          <li>Draw points, steps or ramps on a grid, and reorder the lanes per scene.</li>
+          <li>Hold a MIDI key to play a scene, so transitions and fills land on the beat.</li>
+          <li>Three factory banks: Glitch reel, Motion and Transitions.</li>
+        </ul>
+        <div class="downloads">
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/zoetrope/releases/latest/download/Zoetrope-Setup.exe">Windows<small>10 or 11, 64-bit</small></a>
+          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+          <a class="src" href="https://github.com/pluginsbydom/zoetrope">Source</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" id="cratedig" style="--accent:#f0a040">
+      <div class="media">
+        <img src="media/cratedig.png" width="1222" height="780" alt="Cratedig window: search, a piano key filter, a tempo range, instrument chips and the list of sounds" loading="lazy">
+      </div>
+      <div class="info">
+        <p class="kind">Sample browser</p>
+        <h2>Cratedig</h2>
+        <p>Point it at the sound folders you already have, such as Splice downloads, packs you bought or your own bounces. It lists every sound with its instrument, loop or one-shot, key and tempo. Filter, listen, and drag the sound into your project.</p>
+        <ul>
+          <li>Reads all of it from the names that sample packs and Splice already use. It never moves or renames a file.</li>
+          <li>Filter by instrument, key, major or minor, and a tempo range, or keep only sounds at the project's tempo.</li>
+          <li>Step through results with the arrow keys and hear each one.</li>
+        </ul>
+        <div class="downloads">
+          <span class="dl soon" data-os="windows">Windows<small>Coming soon</small></span>
+          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>Source code is under the MIT license. The built plugins use JUCE and are distributed under the AGPLv3. The installers are not code-signed, so Windows may warn about an unknown publisher, and macOS asks you to allow the installer once in System Settings &gt; Privacy &amp; Security.</p>
+    <p>VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
+  </footer>
+
+  <script>
+    // Put the visitor's own platform first and mark it, so the right button is the obvious one.
+    const os = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? 'macos'
+             : /Win/.test(navigator.platform || navigator.userAgent) ? 'windows' : null;
+    if (os) for (const b of document.querySelectorAll(`a.dl[data-os="${os}"]`)) {
+      b.classList.add('mine');
+      b.parentElement.prepend(b);
+    }
+  </script>
+</body>
+</html>
