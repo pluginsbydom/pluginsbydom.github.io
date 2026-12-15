@@ -20,6 +20,8 @@ The page puts the visitor's own platform first and highlights it.
 .\scripts\capture.ps1 -Video          # also record 8 seconds of each window to media/<id>.mp4 (needs ffmpeg)
 ```
 
+`scripts/cratedig-demo.ps1` re-shoots `media/cratedig.png` on generated demo sounds with neutral names, so the screenshot shows no real sample pack. It points Cratedig at the demo folder for the shot and restores your own Cratedig settings afterwards. Close Cratedig before running it.
+
 `media/zoetrope.png` comes from Zoetrope's own snapshot tool instead (`zoetrope\build-ninja\ZoetropeSnapshot_artefacts\Release\ZoetropeSnapshot.exe <folder>`, file `keys-held.png`).
 
 To show a video, replace the `<img>` in a product's `.media` with:
