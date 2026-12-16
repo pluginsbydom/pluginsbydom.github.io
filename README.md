@@ -29,3 +29,11 @@ To show a video, replace the `<img>` in a product's `.media` with:
 ```html
 <video src="media/toneshelf.mp4" poster="media/toneshelf.png" autoplay muted loop playsinline></video>
 ```
+
+## Sizes and requirements
+
+Each product has a table with what it needs, the installer download size and the installed size. Update these when a release changes them:
+
+- **Download**: the size of the release asset (`gh release view <tag> --repo pluginsbydom/<plugin> --json assets`). Windows uses Explorer's units (1 MB = 1,048,576 bytes) and macOS uses Finder's (1 MB = 1,000,000 bytes).
+- **Installed**: on Windows, the total size of the files the `.iss` script installs (the VST3 folder, the standalone app and, for StemForge and TrackLens, the worker folder). On macOS, the sum of `installKBytes` in the `.pkg`'s `Distribution` file (`tar -xf X-macOS.pkg Distribution`).
+- **Needs**: Windows is `MinVersion` in the `.iss` script; macOS is `CMAKE_OSX_DEPLOYMENT_TARGET` and the architectures in `CMakeLists.txt`.

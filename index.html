@@ -23,7 +23,7 @@
   <main>
     <section class="intro">
       <h1>Free audio plugins,<br>with the source code.</h1>
-      <p>VST3 plugins and standalone apps for Windows and macOS. Download an installer, run it, then rescan plugins in your DAW. Everything runs on your own computer.</p>
+      <p>VST3 plugins and standalone apps for Windows and macOS. Download an installer, run it, then rescan plugins in your DAW. Everything runs on your own computer. Each plugin below lists what it needs and how much disk space it takes.</p>
     </section>
 
     <!-- Each product: one <article>. Media is an <img> or a <video autoplay muted loop playsinline>. -->
@@ -37,16 +37,24 @@
         <h2>StemForge</h2>
         <p>Drop in a song and get it back as six synchronized stems: vocals, drums, bass, guitar, piano and other. Preview each one with gain, mute and solo, then export aligned WAV files and drag them into your project.</p>
         <ul>
-          <li>Runs the Demucs AI model locally, on your GPU when there is one. Your audio never leaves your computer.</li>
+          <li>Runs the Demucs AI model locally, on your processor. Your audio never leaves your computer.</li>
           <li>Separation happens in its own process, so the DAW never stalls.</li>
           <li>Reuses earlier results for a song it has already split.</li>
         </ul>
         <div class="downloads">
-          <span class="dl soon" data-os="windows">Windows<small>Coming soon</small></span>
-          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/stemforge/releases/latest/download/StemForge-Setup.exe">Windows<small>125 MB download</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/stemforge/releases/latest/download/StemForge-macOS.pkg">macOS<small>195 MB download</small></a>
           <a class="src" href="https://github.com/pluginsbydom/stemforge">Source</a>
         </div>
-        <p class="note">The first separation downloads the model, so it needs an internet connection once.</p>
+        <table class="facts">
+          <thead><tr><th></th><th>Windows</th><th>macOS</th></tr></thead>
+          <tbody>
+            <tr><th>Needs</th><td>Windows 10 or 11, 64-bit</td><td>macOS 14 or newer, Apple Silicon</td></tr>
+            <tr><th>Download</th><td>125 MB</td><td>195 MB</td></tr>
+            <tr><th>Installed</th><td>495 MB</td><td>602 MB</td></tr>
+          </tbody>
+        </table>
+        <p class="note">The first separation downloads the AI model (about 55 MB), so it needs an internet connection once. Separated songs are kept on disk so a song is only split once.</p>
       </div>
     </article>
 
@@ -64,10 +72,18 @@
           <li>Says when it is unsure instead of guessing.</li>
         </ul>
         <div class="downloads">
-          <span class="dl soon" data-os="windows">Windows<small>Coming soon</small></span>
-          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/tracklens/releases/latest/download/TrackLens-Setup.exe">Windows<small>75 MB download</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/tracklens/releases/latest/download/TrackLens-macOS.pkg">macOS<small>91 MB download</small></a>
           <a class="src" href="https://github.com/pluginsbydom/tracklens">Source</a>
         </div>
+        <table class="facts">
+          <thead><tr><th></th><th>Windows</th><th>macOS</th></tr></thead>
+          <tbody>
+            <tr><th>Needs</th><td>Windows 10 or 11, 64-bit</td><td>macOS 14 or newer, Apple Silicon</td></tr>
+            <tr><th>Download</th><td>75 MB</td><td>91 MB</td></tr>
+            <tr><th>Installed</th><td>276 MB</td><td>238 MB</td></tr>
+          </tbody>
+        </table>
       </div>
     </article>
 
@@ -85,10 +101,18 @@
           <li>10 built-in presets, and automation that stays with an effect when you move it.</li>
         </ul>
         <div class="downloads">
-          <span class="dl soon" data-os="windows">Windows<small>Coming soon</small></span>
-          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/toneshelf/releases/latest/download/ToneShelf-Setup.exe">Windows<small>4.1 MB download</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/toneshelf/releases/latest/download/ToneShelf-macOS.pkg">macOS<small>9.3 MB download</small></a>
           <a class="src" href="https://github.com/pluginsbydom/toneshelf">Source</a>
         </div>
+        <table class="facts">
+          <thead><tr><th></th><th>Windows</th><th>macOS</th></tr></thead>
+          <tbody>
+            <tr><th>Needs</th><td>Windows 10 or 11, 64-bit</td><td>macOS 11 or newer, Apple Silicon or Intel</td></tr>
+            <tr><th>Download</th><td>4.1 MB</td><td>9.3 MB</td></tr>
+            <tr><th>Installed</th><td>11 MB</td><td>23 MB</td></tr>
+          </tbody>
+        </table>
       </div>
     </article>
 
@@ -106,9 +130,18 @@
           <li>Three factory banks: Glitch reel, Motion and Transitions.</li>
         </ul>
         <div class="downloads">
-          <span class="dl soon" data-os="windows">Windows<small>Coming soon</small></span>
-          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/zoetrope/releases/latest/download/Zoetrope-Setup.exe">Windows<small>4.7 MB download</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/zoetrope/releases/latest/download/Zoetrope-macOS.pkg">macOS<small>10 MB download</small></a>
+          <a class="src" href="https://github.com/pluginsbydom/zoetrope">Source</a>
         </div>
+        <table class="facts">
+          <thead><tr><th></th><th>Windows</th><th>macOS</th></tr></thead>
+          <tbody>
+            <tr><th>Needs</th><td>Windows 10 or 11, 64-bit</td><td>macOS 11 or newer, Apple Silicon or Intel</td></tr>
+            <tr><th>Download</th><td>4.7 MB</td><td>10 MB</td></tr>
+            <tr><th>Installed</th><td>12 MB</td><td>25 MB</td></tr>
+          </tbody>
+        </table>
       </div>
     </article>
 
@@ -127,16 +160,25 @@
           <li>Name got it wrong? Right-click a sound to set its instrument, type, key or tempo. Rescans keep your edits.</li>
         </ul>
         <div class="downloads">
-          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/cratedig/releases/latest/download/Cratedig-Setup.exe">Windows<small>10 or 11, 64-bit</small></a>
-          <span class="dl soon" data-os="macos">macOS<small>Coming soon</small></span>
+          <a class="dl" data-os="windows" href="https://github.com/pluginsbydom/cratedig/releases/latest/download/Cratedig-Setup.exe">Windows<small>4.7 MB download</small></a>
+          <a class="dl" data-os="macos" href="https://github.com/pluginsbydom/cratedig/releases/latest/download/Cratedig-macOS.pkg">macOS<small>11 MB download</small></a>
           <a class="src" href="https://github.com/pluginsbydom/cratedig">Source</a>
         </div>
+        <table class="facts">
+          <thead><tr><th></th><th>Windows</th><th>macOS</th></tr></thead>
+          <tbody>
+            <tr><th>Needs</th><td>Windows 10 or 11, 64-bit</td><td>macOS 11 or newer, Apple Silicon or Intel</td></tr>
+            <tr><th>Download</th><td>4.7 MB</td><td>11 MB</td></tr>
+            <tr><th>Installed</th><td>12 MB</td><td>28 MB</td></tr>
+          </tbody>
+        </table>
       </div>
     </article>
   </main>
 
   <footer>
     <p>Source code is under the MIT license. The built plugins use JUCE and are distributed under the AGPLv3. The installers are not code-signed, so Windows may warn about an unknown publisher, and macOS asks you to allow the installer once in System Settings &gt; Privacy &amp; Security.</p>
+    <p>The VST3 plugins work in any DAW that hosts VST3. The standalone apps need no DAW. Installed sizes cover the plugin, the standalone app and, for StemForge and TrackLens, the analysis engine; they leave out the downloaded StemForge model and anything the apps save while you use them. Sizes are rounded and use the units Windows Explorer and the macOS Finder show.</p>
     <p>VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
   </footer>
 
@@ -147,6 +189,11 @@
     if (os) for (const b of document.querySelectorAll(`a.dl[data-os="${os}"]`)) {
       b.classList.add('mine');
       b.parentElement.prepend(b);
+    }
+    // Highlight the visitor's column in each size and requirements table.
+    if (os) for (const row of document.querySelectorAll('.facts tr')) {
+      const cell = row.children[os === 'windows' ? 1 : 2];
+      if (cell) cell.classList.add('mine');
     }
   </script>
 </body>

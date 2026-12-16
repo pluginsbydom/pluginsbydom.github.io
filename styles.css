@@ -105,6 +105,18 @@ a.dl:hover { border-color: var(--accent); }
 .src { align-self: center; margin-left: .4rem; color: var(--muted); font-size: .92rem; }
 .src:hover { color: var(--text); }
 
+.facts {
+  width: 100%;
+  margin: 1.1rem 0 0;
+  border-collapse: collapse;
+  font-size: .85rem;
+}
+.facts th, .facts td { padding: .4rem .6rem .4rem 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.facts thead th { border-top: 0; padding-top: 0; color: var(--muted); font-weight: 600; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+.facts tbody th { width: 5.5rem; color: var(--muted); font-weight: 600; }
+.facts .mine { color: var(--accent); }
+.facts td.mine { color: var(--text); }
+
 .note { margin: 1rem 0 0; font-size: .85rem; color: var(--muted); }
 
 footer {
